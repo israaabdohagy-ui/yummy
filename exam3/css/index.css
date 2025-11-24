@@ -1,0 +1,93 @@
+/* glovel sitting */
+* {padding: 0;
+    margin: 0;
+    box-sizing: border-box; }
+.container{
+  width: 85%;
+}
+img {
+    width: 100%;
+}ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+/* end glovel sitting */
+#body{
+  background-color: #000;
+}
+/*category style------ */
+.category-card,
+.meal-card {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.category-card:hover,
+.meal-card:hover {
+  transform: scale(1.03);
+}
+.category-card img,
+.meal-card img {
+  width: 100%;
+  object-fit: cover;       
+  display: block;
+}
+.category-layer,
+.meal-layer {
+  position: absolute;
+  bottom: -100%;          
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+  background: rgba(240, 240, 240, 0.85);
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  transition: bottom 0.4s ease, opacity 0.4s ease;
+}
+.category-card:hover .category-layer,
+.meal-card:hover .meal-layer {
+  bottom: 0;
+  opacity: 1;           
+}
+.category-layer h4,
+.meal-layer h4 {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.category-layer p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+#offcanvasMenu{
+  width: 15%;
+  background-color: #000 !important;
+}
+.offcanvas-body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;  /* جعل الارتفاع 100% من الشاشة */
+}
+
+.offcanvas-body ul {
+  flex-grow: 1;  /* هذا يسمح للقائمة أن تشغل المساحة المتبقية */
+}
+
+.copyright {
+  margin-top: auto;  /* يضع الفقرة في أسفل الـ sidebar */
+  padding: 10px;
+  font-size: 12px;  /* لتقليل حجم النص */
+  text-align: center;
+}
+.social-icons {
+   margin-top: auto;  /* يضع الفقرة في أسفل الـ sidebar */
+  font-size: 10px;  /* لتقليل حجم النص */
+  text-align: center;}

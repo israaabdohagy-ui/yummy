@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Yummy</title>
+  <link href="./img/logo (1).png" rel="icon" type="image/png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/index.css">
+
+</head>
+
+<body id="body">
+<!-- Navbar -->
+<nav class="navbar bg-dark navbar-dark ">
+  <div class="container-fluid">
+    <button class="btn btn-outline-light" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu">
+      &#9776; Menu
+    </button>
+    <span class="navbar-brand ms-3">Welcome</span>
+  </div>
+</nav>
+<!-- Sidebar / Offcanvas -->
+<div class="offcanvas offcanvas-start bg-dark text-white " tabindex="-1" id="offcanvasMenu">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Menu</h5>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body p-0 ">
+    <ul class="list-group list-group-flush">
+      <li class="list-group-item bg-black text-white border-0 py-3" id="menu-search" style="cursor:pointer;">Search</li>
+      <li class="list-group-item bg-black text-white border-0 py-3" id="menu-categories" style="cursor:pointer;">Categories</li>
+      <li class="list-group-item bg-black text-white border-0 py-3" id="menu-area" style="cursor:pointer;">Area</li>
+      <li class="list-group-item bg-black text-white border-0 py-3" id="menu-ingredients" style="cursor:pointer;">Ingredients</li>
+      <li class="list-group-item bg-black text-white border-0 py-3" id="menu-contact" style="cursor:pointer;">Contact Us</li>
+
+   <div class="social-icons d-flex justify-content-center align-items-end">
+      <a href="https://www.facebook.com" target="_blank" class="social-icon mx-2">
+        <i class="fab fa-facebook fa-2x text-white"></i>
+      </a>
+      <a href="https://wa.me/" target="_blank" class="social-icon mx-2">
+        <i class="fab fa-whatsapp fa-2x text-white"></i>
+      </a>
+      <a href="https://www.instagram.com" target="_blank" class="social-icon mx-2">
+        <i class="fab fa-instagram fa-2x text-white"></i>
+      </a>
+    </div>
+
+
+      
+      <p class="copyright text-white text-center mb-0">Copyright &copy; 2019 All Rights Reserved.</p>
+    </ul>
+  </div>
+</div>
+<!-- Main Content -->
+<div class="container mt-4" id="content">
+  <h3 class="text-center text-bg-light">Welcome to Yummy Meals</h3>
+  <p class="text-center text-light ">Click on the menu to explore meals</p>
+</div>
+<!-- ---------------------------------------------------------START ECMA(JAVA SCRIPT)----------------------------------------------- -->
+  <script src="./js/bootstrap.bundle.js"></script>
+  <!-- Load library from the CDN -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="./js/index.js"></script>
+
+  <!-- end js -->
+</body>
+</html>
